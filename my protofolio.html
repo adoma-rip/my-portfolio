@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(13deg,rgba(237, 237, 237, 0.467) ,#cce7ff);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        h2 {
+            font-size: 25px;
+            margin-bottom: 20px;
+            color: #555;
+        }
+
+        p {
+            font-size: 18px;
+            max-width: 600px;
+            margin-bottom: 20px;
+            color: #666;
+        }
+
+        .skills {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .skill {
+            background-color: #fff;
+            padding: 10px 20px;
+            border-radius: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            font-weight: bold;
+            color: #333;
+        }
+
+        button {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: 0.4s;
+        }
+
+        button:hover {
+            background-color: #45a049;
+            transform: scale(1.1);
+        }
+
+        #message {
+            display: none;
+            opacity: 1;
+            position: fixed;
+            bottom: 100px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: white;
+            padding: 15px 30px;
+            border-radius: 20px;
+            font-size: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: opacity 1s;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Hi, I'm Adam</h1>
+    <h2>Web Developer & Programmer</h2>
+    <p>Welcome to my portfolio! I create interactive websites using HTML, CSS, and JavaScript. Check out my skills below and click the button to see my work in action.</p>
+
+    <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">C++</div>
+        <div class="skill">Python</div>
+    </div>
+
+    
+    <button onclick="openWhatsApp()">Contact Me</button>
+
+    <div id="message"></div>
+
+    <script>
+        function showMessage(text) {
+            let box = document.getElementById("message");
+            box.innerHTML = text;
+            box.style.display = "block";
+            box.style.opacity = 1;
+
+            setTimeout(function(){
+                box.style.opacity = 0;
+                setTimeout(function(){
+                    box.style.display = "none";
+                }, 1000);
+            }, 3000);
+        }
+    </script>
+    <!-- WhatsApp Contact Button -->
+
+    <script>
+        function openWhatsApp(){
+  // حط رقمك هنا بصيغة: 20XXXXXXXXXX مثلاً 201234567890
+            const phone = "201285022742";
+            const text = encodeURIComponent("أهلاً، شوفت بورتفوليوك وعايز أتكلم معاك بخصوص مشروع.");
+            window.open(`https://wa.me/${phone}?text=${text}`, "_blank");
+        }
+    </script>
+
+
+</body>
+</html>
